@@ -126,7 +126,7 @@ Koristit ćemo višeslojnu arhitekturu - prezentacijski sloj (WPF), poslovni slo
 
 ### 5.2.7. Dijagram slučajeva korištenja
 
-[[https://github.com/foivz/rpp22-hluksic20-dkajzogaj20-nmidzic20/blob/master-docs/Documentation/useCase.jpg]]
+[[https://github.com/dkajzogaj/C--with-Nlayer-and-EntityFramework/blob/master-docs/Documentation/useCase.jpg]]
 Dijagram slučajeva korištenja
 
 Prikazani su svi funkcionalni zahtjevi koji su realizirani u aplikaciji. Funkcionalni zahtjevi koji se odnose na upravljanje podacima - unos, izmjenu, brisanje, pregled i pretraživanje medija (CRUD) - su nužno uključeni i u korištenje drugih mogućnosti poput pristupa traileru i e-book previewu, generiranja izvještaja i dobivanja preporuka, pa od tih funkcionalnih zahtjeva postoji include veza prema tom zahtjevu. Dodatno, pošto korisnik ima mogućnost interakcije s vanjskim servisima (mogućnost pretraživanja, pregleda i unosa podataka ne samo ručno/lokalno već i preko vanjskih API-ja poput TMDb-a, IGDB-a i Google Booksa), ona proširuje osnovni slučaj korištenja upravljanja (unosa, pretraživanja, pregleda, izmjene, brisanja) podataka o medijima, kako korisnik za svaki medij npr. ima opciju ne unijeti podatke ručno, nego ih pronaći i povući s vanjskog servisa tako da se polja s podacima automatski popune. 
@@ -322,24 +322,24 @@ Autor 6.9, 6.10, 6.11, 6.12 - David Kajzogaj
 | **Alternativni procesi** | (1) Isto kao glavni.<br>(2) Korisnik unosi korisničko ime/e-mail i lozinku.<br>(3) Korisnik klikne na gumb Prijava.<br>(4) Korisnik je prijavljen i otvara se početni ekran.<br>(1) Isto kao glavni.<br>(2) Korisnik unosi krivo korisničko ime/e-mail ili lozinku.<br>(3) Korisnik klikne na gumb Prijava.<br>(4) Baca se poruka o krivim podacima.<br>(5) Povratak na prijavu.<br>(1-3) Isto kao glavni.<br>(4) Korisnik unosi već postojeće korisničko ime ili e-mail.<br>(5) Baca se poruka o nevaljanim podacima.<br>(6) Povratak na registraciju. |
 
 ### 6.1.2. Dijagram slijeda
-[[https://github.com/foivz/rpp22-hluksic20-dkajzogaj20-nmidzic20/blob/master-docs/Documentation/Registracija_seq_diag.jpg]]
+[[https://github.com/dkajzogaj/C--with-Nlayer-and-EntityFramework/blob/master-docs/Documentation/Registracija_seq_diag.jpg]]
 
 Slika . dijagram slijeda za registraciju
 ### 6.1.3. Dijagram aktivnosti
-[[https://github.com/foivz/rpp22-hluksic20-dkajzogaj20-nmidzic20/blob/master-docs/Documentation/Registracija_act_diag.jpg]]
+[[https://github.com/dkajzogaj/C--with-Nlayer-and-EntityFramework/blob/master-docs/Documentation/Registracija_act_diag.jpg]]
 
 Slika . dijagram aktivnosti za registraciju
 
-[[https://github.com/foivz/rpp22-hluksic20-dkajzogaj20-nmidzic20/blob/master-docs/Documentation/Prijava_act_diag.jpg]]
+[[https://github.com/dkajzogaj/C--with-Nlayer-and-EntityFramework/blob/master-docs/Documentation/Prijava_act_diag.jpg]]
 
 Slika . dijagram aktivnosti za prijavu
 ### 6.1.4. Dijagram klasa
-[[https://github.com/foivz/rpp22-hluksic20-dkajzogaj20-nmidzic20/blob/master-docs/Documentation/Registracija_class_diag.jpg]]
+[[https://github.com/dkajzogaj/C--with-Nlayer-and-EntityFramework/blob/master-docs/Documentation/Registracija_class_diag.jpg]]
 
 Slika . dijagram klasa za registraciju
 
 ### 6.1.4. Dijagram slučajeva korištenja
-[[https://github.com/foivz/rpp22-hluksic20-dkajzogaj20-nmidzic20/blob/master-docs/Documentation/Prijava_use_case.jpg]]
+[[https://github.com/dkajzogaj/C--with-Nlayer-and-EntityFramework/blob/master-docs/Documentation/Prijava_use_case.jpg]]
 
 Slika . dijagram slučajeva korištenja za prijavu
 ## 6.2. F02 - CRUD funkcionalnost za igre
@@ -359,22 +359,22 @@ Slika . dijagram slučajeva korištenja za prijavu
 | **Alternativni procesi** | (1-4) Isto kao standardni.<br>(6) Korisnik klikne za odustajanje od dodavanja filma u listu. <br>(12) Zatvara se prozor za dodavanje i igra nije dodana u listu. |
 
 ### 6.2.2. Dijagram slijeda
-[[https://github.com/foivz/rpp22-hluksic20-dkajzogaj20-nmidzic20/blob/master-docs/Documentation/Dodavanje%20videoigre_seq_diag.jpg]]
+[[https://github.com/dkajzogaj/C--with-Nlayer-and-EntityFramework/blob/master-docs/Documentation/Dodavanje%20videoigre_seq_diag.jpg]]
 
 Slika 4. Dijagram slijeda dodavanja videoigre
 
 ### 6.2.3. Dijagram aktivnosti
-[[https://github.com/foivz/rpp22-hluksic20-dkajzogaj20-nmidzic20/blob/master-docs/Documentation/Prikaz%20informacija%20o%20videoigri_act_diag.jpg]]
+[[https://github.com/dkajzogaj/C--with-Nlayer-and-EntityFramework/blob/master-docs/Documentation/Prikaz%20informacija%20o%20videoigri_act_diag.jpg]]
 
 Slika 5. Dijagram aktivnosti pregleda informacija i dodavanja videoigre
 
 ### 6.2.4. Dijagram klasa
-[[https://github.com/foivz/rpp22-hluksic20-dkajzogaj20-nmidzic20/blob/master-docs/Documentation/Igre_class_diag.jpg]]
+[[https://github.com/dkajzogaj/C--with-Nlayer-and-EntityFramework/blob/master-docs/Documentation/Igre_class_diag.jpg]]
 
 Slika 6. Dijagram klasa uključenih u dodavanje videoigara
 
 ### 6.1.4. Dijagram slučajeva korištenja
-[[https://github.com/foivz/rpp22-hluksic20-dkajzogaj20-nmidzic20/blob/master-docs/Documentation/Igre_use_case.jpg]]
+[[https://github.com/dkajzogaj/C--with-Nlayer-and-EntityFramework/blob/master-docs/Documentation/Igre_use_case.jpg]]
 
 Slika . dijagram slučajeva korištenja za dodavanje igre
 
@@ -395,14 +395,14 @@ Slika . dijagram slučajeva korištenja za dodavanje igre
 | **Alternativni procesi** | (1) Isto <br>(2) Otvara se prozor s popisom preporučenih igara, zajedno s porukom upozorenja o manjku informacija. <br>(3) Isto |
 
 ### 6.3.2. Dijagram slijeda
-[[https://github.com/foivz/rpp22-hluksic20-dkajzogaj20-nmidzic20/blob/master-docs/Documentation/Sustav%20preporuke%20za%20igre_seq_diag.jpg]]
+[[https://github.com/dkajzogaj/C--with-Nlayer-and-EntityFramework/blob/master-docs/Documentation/Sustav%20preporuke%20za%20igre_seq_diag.jpg]]
 ### 6.3.3. Dijagram aktivnosti
-[[https://github.com/foivz/rpp22-hluksic20-dkajzogaj20-nmidzic20/blob/master-docs/Documentation/Sustav%20preporuke%20za%20igre act_diag.jpg]]
+[[https://github.com/dkajzogaj/C--with-Nlayer-and-EntityFramework/blob/master-docs/Documentation/Sustav%20preporuke%20za%20igre act_diag.jpg]]
 ### 6.3.4. Dijagram klasa
-[[https://github.com/foivz/rpp22-hluksic20-dkajzogaj20-nmidzic20/blob/master-docs/Documentation/Sustav%20preporuke%20za%20igre_class_diag.jpg]]
+[[https://github.com/dkajzogaj/C--with-Nlayer-and-EntityFramework/blob/master-docs/Documentation/Sustav%20preporuke%20za%20igre_class_diag.jpg]]
 
 ### 6.1.4. Dijagram slučajeva korištenja
-[[https://github.com/foivz/rpp22-hluksic20-dkajzogaj20-nmidzic20/blob/master-docs/Documentation/Igre_preporuke_use_case.jpg]]
+[[https://github.com/dkajzogaj/C--with-Nlayer-and-EntityFramework/blob/master-docs/Documentation/Igre_preporuke_use_case.jpg]]
 
 Slika . dijagram slučajeva korištenja za preporuke igri
 
@@ -423,14 +423,14 @@ Slika . dijagram slučajeva korištenja za preporuke igri
 | **Alternativni procesi** | (1)-(3) Isti kao u standardnom. <br>(4) Baca se upozorenje da nije detektiran ne postoji pisač. |
 
 ### 6.4.2. Dijagram slijeda
-[[https://github.com/foivz/rpp22-hluksic20-dkajzogaj20-nmidzic20/blob/master-docs/Documentation/Izvje%C5%A1taj%20igre_seq_diag.jpg]]
+[[https://github.com/dkajzogaj/C--with-Nlayer-and-EntityFramework/blob/master-docs/Documentation/Izvje%C5%A1taj%20igre_seq_diag.jpg]]
 ### 6.4.3. Dijagram aktivnosti
-[[https://github.com/foivz/rpp22-hluksic20-dkajzogaj20-nmidzic20/blob/master-docs/Documentation/Izvje%C5%A1taj%20igre_act_diag.jpg]]
+[[https://github.com/dkajzogaj/C--with-Nlayer-and-EntityFramework/blob/master-docs/Documentation/Izvje%C5%A1taj%20igre_act_diag.jpg]]
 ### 6.4.4. Dijagram klasa
-[[https://github.com/foivz/rpp22-hluksic20-dkajzogaj20-nmidzic20/blob/master-docs/Documentation/Izvje%C5%A1taj%20igre_class_diag.jpg]]
+[[https://github.com/dkajzogaj/C--with-Nlayer-and-EntityFramework/blob/master-docs/Documentation/Izvje%C5%A1taj%20igre_class_diag.jpg]]
 
 ### 6.1.4. Dijagram slučajeva korištenja
-[[https://github.com/foivz/rpp22-hluksic20-dkajzogaj20-nmidzic20/blob/master-docs/Documentation/Igre_report_use_case.jpg]]
+[[https://github.com/dkajzogaj/C--with-Nlayer-and-EntityFramework/blob/master-docs/Documentation/Igre_report_use_case.jpg]]
 
 Slika . dijagram slučajeva korištenja za izvještaj o igrama
 
@@ -452,7 +452,7 @@ Slika . dijagram slučajeva korištenja za izvještaj o igrama
 
 ### 6.5.2. Dijagram slijeda
 
-[[https://github.com/foivz/rpp22-hluksic20-dkajzogaj20-nmidzic20/blob/master-docs/Documentation/FZ5-SD1.jpg]]
+[[https://github.com/dkajzogaj/C--with-Nlayer-and-EntityFramework/blob/master-docs/Documentation/FZ5-SD1.jpg]]
 
 Slika 7. Dijagram slijeda za dodavanje custom liste (izrada u alatu Visual Paradigm Community)
 
@@ -460,19 +460,19 @@ Korisnik se nalazi u zaslonu za kategoriju filmova na kojoj postoje obavezne lis
 
 Pošto će UCAddCustomList biti ista za knjige, filmove i igre (tj. za sve se medije može koristiti ista forma za dodavanje custom liste za taj određeni medij), forma treba od statičke klase StateManager koja će pratiti gdje se korisnik trenutno nalazi (kategorija filmova, knjiga ili igara) saznati za koju kategoriju se dodaje custom lista, te će dobiti odgovor u obliku enumeracije MediaCategory.Movies, tako da zna da treba pospremiti podatke u objekt MovieListCategory, a ne BookListCategory ili GameListCategory. Predaje film klasi poslovnog sloja ListCategoryServices, koja koristi klasu sloja pristupa podacima ListCategoryRepository, koja će pomoću kontekstne klase DbContext spremiti film u bazu. Na kraju se forma zatvara i osvježava UI tako da će korisnik moći vidjeti da je dodana custom lista.
 
-[[https://github.com/foivz/rpp22-hluksic20-dkajzogaj20-nmidzic20/blob/master-docs/Documentation/Dodavanje%20filma.jpg]]
+[[https://github.com/dkajzogaj/C--with-Nlayer-and-EntityFramework/blob/master-docs/Documentation/Dodavanje%20filma.jpg]]
 Slika 8. Dijagram slijeda za dodavanje filma na odabranu listu (TODO, Watched, custom listu...) (izrada u alatu Visual Paradigm Community)
 
 Ako je korisnik u prikazu informacija o filmu (FrmMovieInfo) na kojeg je došao klikanjem naslova tog filma, ima opciju dodati taj film na neku listu. Klikom na Add se otvara forma koja pri loadanju prvo dohvaća u kojoj se kategoriji nalazi korisnik od StateManagera (Movies) pošto formu FrmAdd možemo koristiti za sve tj. i za dodavanje knjige i igre, ne samo filma. Kad forma zna da se dodaje film, može dohvatiti sve liste kategorija za filmove koje postoje (one obavezne TODO, Favorites itd. + bilo koje custom liste koje je korisnik dodao za kategoriju filmova). Kada dobije MovieListCategory listu, može njihovim nazivima (TODO, Favorites...) popuniti combo box. Korisnik odabire na koju listu želi dodati film. Forma stvara objekt Movie i šalje ga preko odgovarajućih metoda poslovnog i podatkovnog sloja te sprema u bazu. Korisnik će moći vidjeti da je naslov filma dodan na odgovarajuću listu.
 
 ### 6.5.3. Dijagram aktivnosti
 
-[[https://github.com/foivz/rpp22-hluksic20-dkajzogaj20-nmidzic20/blob/master-docs/Documentation/Prikaz%20informacija%20o%20filmu%20i%20dodavanje%20na%20listu.jpg]]
+[[https://github.com/dkajzogaj/C--with-Nlayer-and-EntityFramework/blob/master-docs/Documentation/Prikaz%20informacija%20o%20filmu%20i%20dodavanje%20na%20listu.jpg]]
 Slika 9. Dijagram aktivnosti za prikaz informacija o filmu i dodavanje filma (izrada u alatu Visual Paradigm Community)
 
 ### 6.5.4. Dijagram klasa
 
-[[https://github.com/foivz/rpp22-hluksic20-dkajzogaj20-nmidzic20/blob/master-docs/Documentation/CRUD%20funkcionalnosti%20za%20filmove.jpg]]
+[[https://github.com/dkajzogaj/C--with-Nlayer-and-EntityFramework/blob/master-docs/Documentation/CRUD%20funkcionalnosti%20za%20filmove.jpg]]
 Slika 10. Dijagram klasa za prikaz CRUD filmova (izrada u alatu Visual Paradigm Community)
 
 Klase sasvim desno su klase prezentacijskog sloja tj. FrmAddItem i FrmAddCustomList, one se mogu koristiti za bilo koji medij (film/knjige/igre), pa radi toga trebaju informaciju od StateManagera u kojoj kategoriji medija se korisnik trenutno nalazi kako bi znale koji objekt instancirati i slati, tj. ovdje objekt Movie ili MovieListCategory. Forme će instancirati odgovarajuće Services klase pa su vezane na njih kompozicijom, dok je StateManager statička klasa koju koriste ali ne instanciraju, pa su na nju vezane agregacijom. 
@@ -484,7 +484,7 @@ Sasvim lijevo su klase podatkovnog sloja: Repository<T>, ListCategoryRepository,
 Na dnu su entiteti odnosno klase entitetnog sloja: Movie, Genre, MovieListCategory. Njih mogu koristiti sve klase koje to trebaju, dok klase prezentacijskog sloja pristupaju klasama podatkovnog sloja samo preko poslovnih klasa. DbContext sadrži liste objekata ovih klasa koje odgovaraju tablicama i podacima u bazi. MovieListCategory je lista za medij filmova koja ima svoje ime npr. Favorit ili neko custom ime koje je korisnik dao ako je kreirao custom listu, boju pozadine naslova kojom će se isticati na grafičkom sučelju npr. crvena, i ima navigacijsko svojstvo za sve objekte Movie koji su popisani na toj određenoj listi. S druge strane, List<Movies> u kontekstnoj klasi je lista svih filmova koje je korisnik dodao, neovisno o tome na kojoj su listi.
 
 ### 6.5.5 Dijagram slučaja korištenja
-[[https://github.com/foivz/rpp22-hluksic20-dkajzogaj20-nmidzic20/blob/master-docs/Documentation/usecaseCRUD.jpg]]  
+[[https://github.com/dkajzogaj/C--with-Nlayer-and-EntityFramework/blob/master-docs/Documentation/usecaseCRUD.jpg]]  
 Dijagram slučaja korištenja za dodavanje filma (Visual Paradigm Community). 
 
 ## 6.6. F06 - Trailer za film unutar aplikacije
@@ -505,19 +505,19 @@ Dijagram slučaja korištenja za dodavanje filma (Visual Paradigm Community).
 
 ### 6.6.2. Dijagram slijeda
 
-[[https://github.com/foivz/rpp22-hluksic20-dkajzogaj20-nmidzic20/blob/master-docs/Documentation/Trailer%20za%20film.jpg]]
+[[https://github.com/dkajzogaj/C--with-Nlayer-and-EntityFramework/blob/master-docs/Documentation/Trailer%20za%20film.jpg]]
 Slika 11. Dijagram slijeda za mogućnost trailera kod prikaza informacija o filmu (izrada u alatu Visual Paradigm Community)
 
 U ovom slučaju će se po mogućnosti (treba testirati) koristiti third-party biblioteka (https://github.com/LordMike/TMDbLib) koja se još uvijek održava. Ona dozvoljava kreiranje TMDbClient objekta za jednostavan pristup TMDb bazi filmova, vanjskom API-ju koji će se koristiti kod pretraživanja filmova te dohvata relevantnih informacija o njima kako bi se mogle prikazati korisniku kada klikne na naslov filma. Prema informacijama u njihovoj dokumentaciji, dohvat filma se može obaviti pozivom metode SearchMovieAsync s uključenim opcijama MovieMethods.Credits i Video kako bi se dohvatile informacije i o glumcima te traileru. Klasa poslovne logike MovieServices se brine za pristup vanjskom API-ju te za izvlačenje relevantnih informacija u objekt Movie koji će vratiti formi FrmMovieView da ona može prikazati sve informacije korisniku. Jedna od informacija bi trebao biti i URL trailera, koji će se iskoristiti za XAML element MediaElement kako bi se mogao automatski pustiti korisniku. Klikom na trailer korisnik ima mogućnost pauzirati ili pustiti video, ovisno o tome je li video trenutno pauziran ili nije.
 
 ### 6.6.3. Dijagram aktivnosti
 
-[[https://github.com/foivz/rpp22-hluksic20-dkajzogaj20-nmidzic20/blob/master-docs/Documentation/Trailer%20za%20film_dijag_akt.jpg]]
+[[https://github.com/dkajzogaj/C--with-Nlayer-and-EntityFramework/blob/master-docs/Documentation/Trailer%20za%20film_dijag_akt.jpg]]
 Slika 12. Dijagram aktivnosti za mogućnost trailera kod prikaza informacija o filmu (izrada u alatu Visual Paradigm Community)
 
 ### 6.6.4. Dijagram klasa
 
-[[https://github.com/foivz/rpp22-hluksic20-dkajzogaj20-nmidzic20/blob/master-docs/Documentation/Trailer%20dijag_klasa.jpg]]
+[[https://github.com/dkajzogaj/C--with-Nlayer-and-EntityFramework/blob/master-docs/Documentation/Trailer%20dijag_klasa.jpg]]
 Slika 13. Dijagram klasa za mogućnost trailera kod prikaza informacija o filmu (izrada u alatu Visual Paradigm Community)
 
 Ovdje nisu prikazane sve metode i atributi klase TMDbClient pošto je ona iz third-party biblioteke, a u ovom slučaju je samo relevantna njezina metoda SearchMovieAsync koja vraća filmove s TMDb. Desno je klasa FrmMovieView, klasa prezentacijskog sloja, koja instancira klasu poslovnog sloja MovieServices, kako bi ona pristupila TMDb-u. Pošto klasa FrmMovieView neće u ovom slučaju instancirati Movie nego će ga dobiti od MovieServices, za klasu Movie vezana je agregacijom, a MovieServices kompozicijom. Movie je klasa entitetnog sloja koje mogu koristiti klase svih slojeva.
@@ -540,21 +540,21 @@ Ovdje nisu prikazane sve metode i atributi klase TMDbClient pošto je ona iz thi
 
 ### 6.7.2. Dijagram slijeda
 
-[[https://github.com/foivz/rpp22-hluksic20-dkajzogaj20-nmidzic20/blob/master-docs/Documentation/Sustav%20preporuke%20za%20filmove.jpg]]
+[[https://github.com/dkajzogaj/C--with-Nlayer-and-EntityFramework/blob/master-docs/Documentation/Sustav%20preporuke%20za%20filmove.jpg]]
 Slika 14. Dijagram slijeda za sustav preporuke filmova (izrada u alatu Visual Paradigm Community)
 
 RecommendServices je klasa koja obavlja logiku sustava preporuke i koja će na temelju informacije od StateManagera znati da treba obaviti metodu RecommendMovies, te će dohvatiti sve filmove i liste kategorija te na temelju analize (metoda PerformAnalysis) dohvatiti filmove s onim ključnim riječima (redatelj, žanr, glumci, tematika itd.) koji bi mogli biti od interesa korisniku.
 
 ### 6.7.3. Dijagram aktivnosti
 
-[[https://github.com/foivz/rpp22-hluksic20-dkajzogaj20-nmidzic20/blob/master-docs/Documentation/Sustav%20preporuke%20za%20filmove_dijag_akt.jpg]]
+[[https://github.com/dkajzogaj/C--with-Nlayer-and-EntityFramework/blob/master-docs/Documentation/Sustav%20preporuke%20za%20filmove_dijag_akt.jpg]]
 Slika 15. Dijagram aktivnosti za sustav preporuke filmova (izrada u alatu Visual Paradigm Community)
 
 Dijagram aktivnosti prikazuje logiku na kojoj će se temeljiti algoritam za preporučivanje (konačna implementacija algoritma će vjerojatno uzimati više faktora u obzir nego što je prikazano). Iterira se kroz dohvaćene filmove koje je korisnik spremio i razvrstao po listama, bilježe se značajke poput redatelja, žanra itd. kako bi se mogle pronaći koje se najčešće ponavljaju, te se na temelju liste dodijeljuje određeni broj bodova svakom filmu - npr. ako je u Favoritima, dobiva 3, ako je samo Odgledan dobiva 2 i ako ga se tek treba gledati (što znači da je korisnik zainteresiran za njega), dobiva 1 bod. Na kraju se od TMDb-a traže oni filmovi koji imaju najčešće značajke i najviše bodova te se ti uvrštavaju u listu preporuke.
 
 ### 6.7.4. Dijagram klasa
 
-[[https://github.com/foivz/rpp22-hluksic20-dkajzogaj20-nmidzic20/blob/master-docs/Documentation/Sustav%20preporuke%20za%20filmove_dija_klasa.jpg]]
+[[https://github.com/dkajzogaj/C--with-Nlayer-and-EntityFramework/blob/master-docs/Documentation/Sustav%20preporuke%20za%20filmove_dija_klasa.jpg]]
 Slika 16. Dijagram klasa za sustav preporuke filmova (izrada u alatu Visual Paradigm Community)
 
 Servisne klase i repozitoriji su isti kao prethodnim dijagramima te su ovdje dodane prezentacijska klasa FrmRecommend koja se koristi za bilo koji medij, poslovna klasa RecommendServices zadužena za preporuke kod bilo kojeg medija (u ovom slučaju poziva samo RecommendMovies) i TMDb Client koji služi poslovnom sloju tj. klasi RecommendServices za pristup vanjskom API-ju TMDb-a. RecommendKlasa može imati 3 PerformAnalysis metode korištenjem nadjačavanja, pa se poziva odgovarajući PerformAnalysis ovisno o tome je li predani argument za knjige, igre ili film.
@@ -577,21 +577,21 @@ Servisne klase i repozitoriji su isti kao prethodnim dijagramima te su ovdje dod
 
 ### 6.8.2. Dijagram slijeda
 
-[[https://github.com/foivz/rpp22-hluksic20-dkajzogaj20-nmidzic20/blob/master-docs/Documentation/Izvje%C5%A1taj%20filmovi.jpg]]
+[[https://github.com/dkajzogaj/C--with-Nlayer-and-EntityFramework/blob/master-docs/Documentation/Izvje%C5%A1taj%20filmovi.jpg]]
 Slika 17. Dijagram slijeda za izvještaj za filmove (izrada u alatu Visual Paradigm Community)
 
 FrmReport traži od StateManagera da joj preda odgovarajući Report jer ne zna radi li s izvještajem za filmove, knjige ili igre, pa zato radi sa sučeljem IReport jer će u bilo kojem slučaju moći pozvati metodu GenerateReport nad vraćenim objektom. U ovom slučaju StateManager kreira i vraća MovieReporter jer zna da je korisnik trenutno u sekciji filmova. Izvršava se metoda GenerateReport specifična za MovieReporter te ona dohvaća sve liste kategorija i ima pristup filmovima unutar njih, na temelju tih informacija izrađuje statistiku (metoda CreateReport) te novokreirani objekt klase MovieReport, koja formatira izvještaj, vraća prezentacijskom sloju, koji metodom CreateReportPDF pretvara izvještaj u dokument koji se može prikazivati kao PDF pomoću WPF-ove klase PdfDocument, koja nudi i gumb za printanje te mogućnost printanja kod prikaza PDF-a.
 
 ### 6.8.3. Dijagram aktivnosti
 
-[[https://github.com/foivz/rpp22-hluksic20-dkajzogaj20-nmidzic20/blob/master-docs/Documentation/Izvje%C5%A1taj%20filmovi_diag_akt.jpg]]
+[[https://github.com/dkajzogaj/C--with-Nlayer-and-EntityFramework/blob/master-docs/Documentation/Izvje%C5%A1taj%20filmovi_diag_akt.jpg]]
 Slika 18. Dijagram aktivnosti za izvještaj za filmove (izrada u alatu Visual Paradigm Community)
 
 Točan algoritam i format za implementaciju izvještaja bit će finalizirani tokom projekta.
 
 ### 6.8.4. Dijagram klasa
 
-[[https://github.com/foivz/rpp22-hluksic20-dkajzogaj20-nmidzic20/blob/master-docs/Documentation/Izvje%C5%A1taj%20filmovi_diag_class.jpg]]
+[[https://github.com/dkajzogaj/C--with-Nlayer-and-EntityFramework/blob/master-docs/Documentation/Izvje%C5%A1taj%20filmovi_diag_class.jpg]]
 Slika 19. Dijagram klasa za izvještaj za filmove (izrada u alatu Visual Paradigm Community)
 
 Prikazana je apstraktna klasa Report od koje mogu nasljeđivati sve vrste izvještaja, ovdje relevantan samo MovieReport koji bira i formatira informacije izvještaja. Sučelje IReporter služi formi FrmReport da ona može pozvati metodu nad kojim god objektom koji joj se pošalje od strane StateManagera a koji implementira to sučelje, u ovom slučaju će to biti MovieReporter, klasa poslovne logike koja se brine za kreiranje MovieReporta i vraća ga formi. Forma pretvara MovieReport u objekt WPF klase PdfDocument prikaz pozivom vlastite metode CreateReportPDF, kao dio te klase je omogućena i funkcionalnost ispisa.
@@ -613,20 +613,20 @@ Prikazana je apstraktna klasa Report od koje mogu nasljeđivati sve vrste izvje�
 | **Alternativni procesi** |(1-4) Isto kao standardni.  <br>(5) Korisnik klikne za odustajanje od dodavanja custom liste.  <br>(6) Miče se prozor za dodavanje i nije dodana nova custom lista na zaslon.  <br> (7-11) Korisnik klikne za odustajanje od dodavanja knjige u listu.  <br> (12) Miče se prozor za dodavanje i naslov filma nije dodan u listu. |
 
 ### 6.9.2. Dijagram slijeda
-[[https://github.com/foivz/rpp22-hluksic20-dkajzogaj20-nmidzic20/blob/dfb6b51b6794ab4f1e587c320accedd379d27865/Documentation/SDDodavanjeCustomListeDONE.jpg]]  
+[[https://github.com/dkajzogaj/C--with-Nlayer-and-EntityFramework/blob/dfb6b51b6794ab4f1e587c320accedd379d27865/Documentation/SDDodavanjeCustomListeDONE.jpg]]  
 Dijagram slijeda za dodavanje custom liste (Visual Paradigm Community).  
   
     
-[[https://github.com/foivz/rpp22-hluksic20-dkajzogaj20-nmidzic20/blob/0b006ec291444cc59511c086113a00cf2c98d536/Documentation/SDCRUDKnjigeDONE.jpg]]    
+[[https://github.com/dkajzogaj/C--with-Nlayer-and-EntityFramework/blob/0b006ec291444cc59511c086113a00cf2c98d536/Documentation/SDCRUDKnjigeDONE.jpg]]    
 Dijagram slijeda za dodavanje knjiga (Visual Paradigm Community).  
 ### 6.9.3. Dijagram aktivnosti
-[[https://github.com/foivz/rpp22-hluksic20-dkajzogaj20-nmidzic20/blob/0b006ec291444cc59511c086113a00cf2c98d536/Documentation/ADCRUDKnjigeDONE.jpg]]  
+[[https://github.com/dkajzogaj/C--with-Nlayer-and-EntityFramework/blob/0b006ec291444cc59511c086113a00cf2c98d536/Documentation/ADCRUDKnjigeDONE.jpg]]  
 Dijagram aktivnosti za dodavanje knjiga (Visual Paradigm Community).
 ### 6.9.4. Dijagram klasa
-[[https://github.com/foivz/rpp22-hluksic20-dkajzogaj20-nmidzic20/blob/0b006ec291444cc59511c086113a00cf2c98d536/Documentation/CDCRUDKnjigeDONE.jpg]]  
+[[https://github.com/dkajzogaj/C--with-Nlayer-and-EntityFramework/blob/0b006ec291444cc59511c086113a00cf2c98d536/Documentation/CDCRUDKnjigeDONE.jpg]]  
 Dijagram klasa za prikaz CRUD knjiga (Visual Paradigm Community).  
 ### 6.9.5 Dijagram slučaja korištenja
-[[https://github.com/foivz/rpp22-hluksic20-dkajzogaj20-nmidzic20/blob/ab8b095d451f1a6957987180a7651ecc216dbb1f/Documentation/UCCRUDBook.jpg]]  
+[[https://github.com/dkajzogaj/C--with-Nlayer-and-EntityFramework/blob/ab8b095d451f1a6957987180a7651ecc216dbb1f/Documentation/UCCRUDBook.jpg]]  
 Dijagram slučaja korištenja za dodavanje knjige (Visual Paradigm Community).  
 ## 6.10. F10 - E-book preview unutar aplikacije
 ### 6.10.1. Detaljna specifikacija
@@ -645,16 +645,16 @@ Dijagram slučaja korištenja za dodavanje knjige (Visual Paradigm Community).
 | **Alternativni procesi** | - |
 
 ### 6.10.2. Dijagram slijeda
-[[https://github.com/foivz/rpp22-hluksic20-dkajzogaj20-nmidzic20/blob/a31707546f58f6e77aac814ad7bab6e26d03df1a/Documentation/SDE-BookPreviewDONE.jpg]]  
+[[https://github.com/dkajzogaj/C--with-Nlayer-and-EntityFramework/blob/a31707546f58f6e77aac814ad7bab6e26d03df1a/Documentation/SDE-BookPreviewDONE.jpg]]  
 Dijagram slijeda za prikaz E-knjige (Visual Paradigm Community).
 ### 6.10.3. Dijagram aktivnosti
-[[https://github.com/foivz/rpp22-hluksic20-dkajzogaj20-nmidzic20/blob/a31707546f58f6e77aac814ad7bab6e26d03df1a/Documentation/ADE-BookPreviewDONE.jpg]]  
+[[https://github.com/dkajzogaj/C--with-Nlayer-and-EntityFramework/blob/a31707546f58f6e77aac814ad7bab6e26d03df1a/Documentation/ADE-BookPreviewDONE.jpg]]  
 Dijagram aktivnosti za prikaz E-knjige (Visual Paradigm Community).
 ### 6.10.4. Dijagram klasa
-[[https://github.com/foivz/rpp22-hluksic20-dkajzogaj20-nmidzic20/blob/a31707546f58f6e77aac814ad7bab6e26d03df1a/Documentation/CDE-BookPreviewDONE.jpg]]  
+[[https://github.com/dkajzogaj/C--with-Nlayer-and-EntityFramework/blob/a31707546f58f6e77aac814ad7bab6e26d03df1a/Documentation/CDE-BookPreviewDONE.jpg]]  
 Dijagram klasa za prikaz E-knjige (Visual Paradigm Community).  
 ### 6.10.5  Dijagram slučaja korištenja  
-[[https://github.com/foivz/rpp22-hluksic20-dkajzogaj20-nmidzic20/blob/ab8b095d451f1a6957987180a7651ecc216dbb1f/Documentation/UCE-Book.jpg]]  
+[[https://github.com/dkajzogaj/C--with-Nlayer-and-EntityFramework/blob/ab8b095d451f1a6957987180a7651ecc216dbb1f/Documentation/UCE-Book.jpg]]  
 Dijagram slučaja korištenja za prikaz E-knjige (Visual Paradigm Community).  
 ## 6.11. F11 - Sustav preporuke za knjige
 ### 6.11.1. Detaljna specifikacija
@@ -673,16 +673,16 @@ Dijagram slučaja korištenja za prikaz E-knjige (Visual Paradigm Community).
 | **Alternativni procesi** | - |
 
 ### 6.11.2. Dijagram slijeda
-[[https://github.com/foivz/rpp22-hluksic20-dkajzogaj20-nmidzic20/blob/00a29d53fcf91fe29bcc0f4a161a0ed6d4df74ae/Documentation/SDBookRecommendDONE.jpg]]  
+[[https://github.com/dkajzogaj/C--with-Nlayer-and-EntityFramework/blob/00a29d53fcf91fe29bcc0f4a161a0ed6d4df74ae/Documentation/SDBookRecommendDONE.jpg]]  
 Dijagram slijeda za preporuke knjiga (Visual Paradigm Community).
 ### 6.11.3. Dijagram aktivnosti
-[[https://github.com/foivz/rpp22-hluksic20-dkajzogaj20-nmidzic20/blob/00a29d53fcf91fe29bcc0f4a161a0ed6d4df74ae/Documentation/ADRecommendBookDONE.jpg]]  
+[[https://github.com/dkajzogaj/C--with-Nlayer-and-EntityFramework/blob/00a29d53fcf91fe29bcc0f4a161a0ed6d4df74ae/Documentation/ADRecommendBookDONE.jpg]]  
 Dijagram aktivnosti za preporuke knjiga (Visual Paradigm Community).
 ### 6.11.4. Dijagram klasa
-[[https://github.com/foivz/rpp22-hluksic20-dkajzogaj20-nmidzic20/blob/00a29d53fcf91fe29bcc0f4a161a0ed6d4df74ae/Documentation/CDBookRecommendDONE.jpg]]  
+[[https://github.com/dkajzogaj/C--with-Nlayer-and-EntityFramework/blob/00a29d53fcf91fe29bcc0f4a161a0ed6d4df74ae/Documentation/CDBookRecommendDONE.jpg]]  
 Dijagram klasa za preporuke knjiga (Visual Paradigm Community).  
 ### 6.11.5  
-[[https://github.com/foivz/rpp22-hluksic20-dkajzogaj20-nmidzic20/blob/ab8b095d451f1a6957987180a7651ecc216dbb1f/Documentation/UCRecommendBook.jpg]]  
+[[https://github.com/dkajzogaj/C--with-Nlayer-and-EntityFramework/blob/ab8b095d451f1a6957987180a7651ecc216dbb1f/Documentation/UCRecommendBook.jpg]]  
 Dijagram slučaja korištenja za preporuke knjiga (Visual Paradigm Community).
 ## 6.12. F12 - Generiranje izvještaja za knjige
 ### 6.12.1. Detaljna specifikacija
@@ -701,22 +701,22 @@ Dijagram slučaja korištenja za preporuke knjiga (Visual Paradigm Community).
 | **Alternativni procesi** | - |
 
 ### 6.12.2. Dijagram slijeda
-[[https://github.com/foivz/rpp22-hluksic20-dkajzogaj20-nmidzic20/blob/ce1b6f892bf915104843b25ad8b71784fdb3d5ff/Documentation/SDReportBookDONE.jpg]]  
+[[https://github.com/dkajzogaj/C--with-Nlayer-and-EntityFramework/blob/ce1b6f892bf915104843b25ad8b71784fdb3d5ff/Documentation/SDReportBookDONE.jpg]]  
 Dijagram slijeda za izvještaj knjiga (Visual Paradigm Community).
 ### 6.12.3. Dijagram aktivnosti
-[[https://github.com/foivz/rpp22-hluksic20-dkajzogaj20-nmidzic20/blob/ce1b6f892bf915104843b25ad8b71784fdb3d5ff/Documentation/ADReportBookDONE.jpg]]  
+[[https://github.com/dkajzogaj/C--with-Nlayer-and-EntityFramework/blob/ce1b6f892bf915104843b25ad8b71784fdb3d5ff/Documentation/ADReportBookDONE.jpg]]  
 Dijagram aktivnosti za izvještaj knjiga (Visual Paradigm Community).
 ### 6.12.4. Dijagram klasa
-[[https://github.com/foivz/rpp22-hluksic20-dkajzogaj20-nmidzic20/blob/ce1b6f892bf915104843b25ad8b71784fdb3d5ff/Documentation/CDReportBookDONE.jpg]] 
+[[https://github.com/dkajzogaj/C--with-Nlayer-and-EntityFramework/blob/ce1b6f892bf915104843b25ad8b71784fdb3d5ff/Documentation/CDReportBookDONE.jpg]] 
 Dijagram klasa za izvještaj knjiga (Visual Paradigm Community).  
 ### 6.12.5 Dijagram slučaja korištenja  
-[[https://github.com/foivz/rpp22-hluksic20-dkajzogaj20-nmidzic20/blob/ab8b095d451f1a6957987180a7651ecc216dbb1f/Documentation/UCReportBook.jpg]]  
+[[https://github.com/dkajzogaj/C--with-Nlayer-and-EntityFramework/blob/ab8b095d451f1a6957987180a7651ecc216dbb1f/Documentation/UCReportBook.jpg]]  
 Dijagram slučaja korištenja za izvještaj knjiga (Visual Paradigm Community).  
 ## 6.13. Kompletan model podataka (ERA)
 
 Autor: Noa Midžić
 
-[[https://github.com/foivz/rpp22-hluksic20-dkajzogaj20-nmidzic20/blob/master-docs/Documentation/ERA.jpg]]
+[[https://github.com/dkajzogaj/C--with-Nlayer-and-EntityFramework/blob/master-docs/Documentation/ERA.jpg]]
 Slika 19. ERA model (izrada u alatu Visual Paradigm Community)
 
 Za svakog korisnika koji se registrira imamo referencu na slabe entitete u kojima je zapisano koje mu liste kategorija pripadaju, pa će te liste i vidjeti kada dođe na početni zaslon nekog medija. Veza između korisnika, liste i medija je preko slabih entiteta MovieistItems, BookListItems i GameListItems, koje sadrže trokomponentni primarni ključ s vanjskim ključevima na tablice Users, Movie/Book/GameListCategories i Movies/Books/Games i tako predstavljaju neku jedinstvenu stavku medija na svakoj listi za svakog korisnika, pa će se tako za svakog korisnika čuvati njegov specifičan odabir kod listi. Kod registracije mu se automatski dodjeljuju liste TODO, Favorites i Played/Watched/Read te će njihovi ID-jevi biti upareni s ID-jem tog korisnika u slabim entitetima za sve kategorije (Users_MovieListCategories, Users_BookListCategories, Users_GameListCategories). Kada korisnik kreira custom listu za neki medij, ta će se custom lista dodati u odgovarajuću tablicu te će također ID nove custom liste biti uparen s ID-jem korisnika i dodan u odgovarajući slabi entitet.
